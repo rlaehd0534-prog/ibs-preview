@@ -1,0 +1,286 @@
+{
+  "generated": "2026-07-24",
+  "base": "https://collab.wylieax.com/user/kdg0534/units/",
+  "site": "https://rlaehd0534-prog.github.io/ibs-preview/",
+  "units": [
+    {
+      "no": 3,
+      "id": "si-01",
+      "group": "전략연구소",
+      "name_ko": "한국바이러스기초연구소",
+      "abbr": "KVRI",
+      "slug": "kvri",
+      "url": "https://collab.wylieax.com/user/kdg0534/units/3_si-01-%ED%95%9C%EA%B5%AD%EB%B0%94%EC%9D%B4%EB%9F%AC%EC%8A%A4%EA%B8%B0%EC%B4%88%EC%97%B0%EA%B5%AC%EC%86%8C-KVRI/KVRI%20Main%20%28standalone%29.html"
+    },
+    {
+      "no": 4,
+      "id": "si-02",
+      "group": "전략연구소",
+      "name_ko": "바이러스연구자원센터",
+      "abbr": "VRRC",
+      "slug": "vrrc",
+      "url": "https://collab.wylieax.com/user/kdg0534/units/4_si-02-%EB%B0%94%EC%9D%B4%EB%9F%AC%EC%8A%A4%EC%97%B0%EA%B5%AC%EC%9E%90%EC%9B%90%EC%84%BC%ED%84%B0-VRRC/VRRC%20Main%20%28standalone%29.html"
+    },
+    {
+      "no": 5,
+      "id": "si-03",
+      "group": "전략연구소",
+      "name_ko": "중이온가속기연구소",
+      "abbr": "RAON",
+      "slug": "raon",
+      "url": "https://collab.wylieax.com/user/kdg0534/units/5_si-03-%EC%A4%91%EC%9D%B4%EC%98%A8%EA%B0%80%EC%86%8D%EA%B8%B0%EC%97%B0%EA%B5%AC%EC%86%8C-RAON/RAON%20Main%20%28standalone%29.html"
+    },
+    {
+      "no": 6,
+      "id": "pn-01",
+      "group": "입자·핵물리",
+      "name_ko": "지하실험연구단",
+      "abbr": "CUP",
+      "slug": "cup",
+      "url": "https://collab.wylieax.com/user/kdg0534/units/6_pn-01-%EC%A7%80%ED%95%98%EC%8B%A4%ED%97%98%EC%97%B0%EA%B5%AC%EB%8B%A8-CUP/CUP%20Main%20%28standalone%29.html"
+    },
+    {
+      "no": 7,
+      "id": "pn-02",
+      "group": "입자·핵물리",
+      "name_ko": "순수물리이론연구단",
+      "abbr": "CTPU",
+      "slug": "ctpu",
+      "url": "https://collab.wylieax.com/user/kdg0534/units/7_pn-02-%EC%88%9C%EC%88%98%EB%AC%BC%EB%A6%AC%EC%9D%B4%EB%A1%A0%EC%97%B0%EA%B5%AC%EB%8B%A8-CTPU/CTPU%20Main%20%28standalone%29.html"
+    },
+    {
+      "no": 8,
+      "id": "pn-03",
+      "group": "입자·핵물리",
+      "name_ko": "희귀핵연구단",
+      "abbr": "CENS",
+      "slug": "cens",
+      "url": "https://collab.wylieax.com/user/kdg0534/units/8_pn-03-%ED%9D%AC%EA%B7%80%ED%95%B5%EC%97%B0%EA%B5%AC%EB%8B%A8-CENS/CENS%20Main%20%28standalone%29.html"
+    },
+    {
+      "no": 9,
+      "id": "pn-04",
+      "group": "입자·핵물리",
+      "name_ko": "암흑물질액시온그룹",
+      "abbr": "DMAG",
+      "slug": "dmag",
+      "url": "https://collab.wylieax.com/user/kdg0534/units/9_pn-04-%EC%95%94%ED%9D%91%EB%AC%BC%EC%A7%88%EC%95%A1%EC%8B%9C%EC%98%A8%EA%B7%B8%EB%A3%B9-DMAG/DMAG%20Main%20%28standalone%29.html"
+    },
+    {
+      "no": 10,
+      "id": "pn-05",
+      "group": "입자·핵물리",
+      "name_ko": "예미랩",
+      "abbr": "Yemilab",
+      "slug": "yemilab",
+      "url": "https://collab.wylieax.com/user/kdg0534/units/10_pn-05-%EC%98%88%EB%AF%B8%EB%9E%A9-Yemilab/Yemilab%20Main%20%28standalone%29.html"
+    },
+    {
+      "no": 11,
+      "id": "lf-01",
+      "group": "생명과학",
+      "name_ko": "기억및교세포연구단",
+      "abbr": "CMG",
+      "slug": "cmg",
+      "url": "https://collab.wylieax.com/user/kdg0534/units/11_lf-01-%EA%B8%B0%EC%96%B5%EB%B0%8F%EA%B5%90%EC%84%B8%ED%8F%AC%EC%97%B0%EA%B5%AC%EB%8B%A8-CMG/CMG%20Main%20%28standalone%29.html"
+    },
+    {
+      "no": 12,
+      "id": "lf-02",
+      "group": "생명과학",
+      "name_ko": "유전체교정연구단",
+      "abbr": "CGE",
+      "slug": "cge",
+      "url": "https://collab.wylieax.com/user/kdg0534/units/12_lf-02-%EC%9C%A0%EC%A0%84%EC%B2%B4%EA%B5%90%EC%A0%95%EC%97%B0%EA%B5%AC%EB%8B%A8-CGE/CGE%20Main%20%28standalone%29.html"
+    },
+    {
+      "no": 13,
+      "id": "lf-03",
+      "group": "생명과학",
+      "name_ko": "바이오분자및세포구조연구단",
+      "abbr": "BCS",
+      "slug": "bcs",
+      "url": "https://collab.wylieax.com/user/kdg0534/units/13_lf-03-%EB%B0%94%EC%9D%B4%EC%98%A4%EB%B6%84%EC%9E%90%EB%B0%8F%EC%84%B8%ED%8F%AC%EA%B5%AC%EC%A1%B0%EC%97%B0%EA%B5%AC%EB%8B%A8-BCS/BCS%20Main%20%28standalone%29.html"
+    },
+    {
+      "no": 14,
+      "id": "qi-01",
+      "group": "양자정보",
+      "name_ko": "트랩이온양자과학연구단",
+      "abbr": "TIQS",
+      "slug": "tiqs",
+      "url": "https://collab.wylieax.com/user/kdg0534/units/14_qi-01-%ED%8A%B8%EB%9E%A9%EC%9D%B4%EC%98%A8%EC%96%91%EC%9E%90%EA%B3%BC%ED%95%99%EC%97%B0%EA%B5%AC%EB%8B%A8-TIQS/TIQS%20Main%20%28standalone%29.html"
+    },
+    {
+      "no": 15,
+      "id": "hq-01",
+      "group": "본원",
+      "name_ko": "기후및지구과학연구단행성대기그룹",
+      "abbr": "PAG",
+      "slug": "pag",
+      "url": "https://collab.wylieax.com/user/kdg0534/units/15_hq-01-%EA%B8%B0%ED%9B%84%EB%B0%8F%EC%A7%80%EA%B5%AC%EA%B3%BC%ED%95%99%EC%97%B0%EA%B5%AC%EB%8B%A8%ED%96%89%EC%84%B1%EB%8C%80%EA%B8%B0%EA%B7%B8%EB%A3%B9-PAG/PAG%20Main%20%28standalone%29.html"
+    },
+    {
+      "no": 16,
+      "id": "cm-01",
+      "group": "응집물질",
+      "name_ko": "기하학수리물리연구단",
+      "abbr": "CGP",
+      "slug": "cgp",
+      "url": "https://collab.wylieax.com/user/kdg0534/units/16_cm-01-%EA%B8%B0%ED%95%98%ED%95%99%EC%88%98%EB%A6%AC%EB%AC%BC%EB%A6%AC%EC%97%B0%EA%B5%AC%EB%8B%A8-CGP/CGP%20Main%20%28standalone%29.html"
+    },
+    {
+      "no": 17,
+      "id": "cm-02",
+      "group": "응집물질",
+      "name_ko": "원자제어저차원전자계연구단",
+      "abbr": "CALDES",
+      "slug": "caldes",
+      "url": "https://collab.wylieax.com/user/kdg0534/units/17_cm-02-%EC%9B%90%EC%9E%90%EC%A0%9C%EC%96%B4%EC%A0%80%EC%B0%A8%EC%9B%90%EC%A0%84%EC%9E%90%EA%B3%84%EC%97%B0%EA%B5%AC%EB%8B%A8-CALDES/CALDES%20Main%20%28standalone%29.html"
+    },
+    {
+      "no": 18,
+      "id": "cm-03",
+      "group": "응집물질",
+      "name_ko": "반데르발스양자물질연구단",
+      "abbr": "VdWQS",
+      "slug": "vdwqs",
+      "url": "https://collab.wylieax.com/user/kdg0534/units/18_cm-03-%EB%B0%98%EB%8D%B0%EB%A5%B4%EB%B0%9C%EC%8A%A4%EC%96%91%EC%9E%90%EB%AC%BC%EC%A7%88%EC%97%B0%EA%B5%AC%EB%8B%A8-VdWQS/VdWQS%20Main%20%28standalone%29.html"
+    },
+    {
+      "no": 19,
+      "id": "bc-01",
+      "group": "의생명·화학",
+      "name_ko": "시냅스뇌질환연구단",
+      "abbr": "Synapse",
+      "slug": "synapse",
+      "url": "https://collab.wylieax.com/user/kdg0534/units/19_bc-01-%EC%8B%9C%EB%83%85%EC%8A%A4%EB%87%8C%EC%A7%88%ED%99%98%EC%97%B0%EA%B5%AC%EB%8B%A8-Synapse/Synapse%20Main%20%28standalone%29.html"
+    },
+    {
+      "no": 20,
+      "id": "bc-02",
+      "group": "의생명·화학",
+      "name_ko": "분자활성촉매반응연구단",
+      "abbr": "CCHF",
+      "slug": "cchf",
+      "url": "https://collab.wylieax.com/user/kdg0534/units/20_bc-02-%EB%B6%84%EC%9E%90%ED%99%9C%EC%84%B1%EC%B4%89%EB%A7%A4%EB%B0%98%EC%9D%91%EC%97%B0%EA%B5%AC%EB%8B%A8-CCHF/CCHF%20Main%20%28standalone%29.html"
+    },
+    {
+      "no": 21,
+      "id": "cv-01",
+      "group": "융합",
+      "name_ko": "다차원탄소재료연구단",
+      "abbr": "CMCM",
+      "slug": "cmcm",
+      "url": "https://collab.wylieax.com/user/kdg0534/units/21_cv-01-%EB%8B%A4%EC%B0%A8%EC%9B%90%ED%83%84%EC%86%8C%EC%9E%AC%EB%A3%8C%EC%97%B0%EA%B5%AC%EB%8B%A8-CMCM/CMCM%20Main%20%28standalone%29.html"
+    },
+    {
+      "no": 22,
+      "id": "cv-02",
+      "group": "융합",
+      "name_ko": "인공지능및로봇기반합성연구단",
+      "abbr": "CARS",
+      "slug": "cars",
+      "url": "https://collab.wylieax.com/user/kdg0534/units/22_cv-02-%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5%EB%B0%8F%EB%A1%9C%EB%B4%87%EA%B8%B0%EB%B0%98%ED%95%A9%EC%84%B1%EC%97%B0%EA%B5%AC%EB%8B%A8-CARS/CARS%20Main%20%28standalone%29.html"
+    },
+    {
+      "no": 23,
+      "id": "cv-03",
+      "group": "융합",
+      "name_ko": "유전체항상성연구단",
+      "abbr": "CGI",
+      "slug": "cgi",
+      "url": "https://collab.wylieax.com/user/kdg0534/units/23_cv-03-%EC%9C%A0%EC%A0%84%EC%B2%B4%ED%95%AD%EC%83%81%EC%84%B1%EC%97%B0%EA%B5%AC%EB%8B%A8-CGI/CGI%20Main%20%28standalone%29.html"
+    },
+    {
+      "no": 24,
+      "id": "ph-01",
+      "group": "광과학",
+      "name_ko": "양자변환연구단",
+      "abbr": "QCR",
+      "slug": "qcr",
+      "url": "https://collab.wylieax.com/user/kdg0534/units/24_ph-01-%EC%96%91%EC%9E%90%EB%B3%80%ED%99%98%EC%97%B0%EA%B5%AC%EB%8B%A8-QCR/QCR%20Main%20%28standalone%29.html"
+    },
+    {
+      "no": 25,
+      "id": "ph-02",
+      "group": "광과학",
+      "name_ko": "상대론적레이저과학연구단",
+      "abbr": "CoReLS",
+      "slug": "corels",
+      "url": "https://collab.wylieax.com/user/kdg0534/units/25_ph-02-%EC%83%81%EB%8C%80%EB%A1%A0%EC%A0%81%EB%A0%88%EC%9D%B4%EC%A0%80%EA%B3%BC%ED%95%99%EC%97%B0%EA%B5%AC%EB%8B%A8-CoReLS/CoReLS%20Main%20%28standalone%29.html"
+    },
+    {
+      "no": 26,
+      "id": "ph-03",
+      "group": "광과학",
+      "name_ko": "마이크로바이옴체뇌생리학연구단",
+      "abbr": "MBB",
+      "slug": "mbb",
+      "url": "https://collab.wylieax.com/user/kdg0534/units/26_ph-03-%EB%A7%88%EC%9D%B4%ED%81%AC%EB%A1%9C%EB%B0%94%EC%9D%B4%EC%98%B4%EC%B2%B4%EB%87%8C%EC%83%9D%EB%A6%AC%ED%95%99%EC%97%B0%EA%B5%AC%EB%8B%A8-MBB/MBB%20Main%20%28standalone%29.html"
+    },
+    {
+      "no": 27,
+      "id": "ex-01",
+      "group": "외부",
+      "name_ko": "나노입자연구단",
+      "abbr": "NANOMAT",
+      "slug": "nanomat",
+      "url": "https://collab.wylieax.com/user/kdg0534/units/27_ex-01-%EB%82%98%EB%85%B8%EC%9E%85%EC%9E%90%EC%97%B0%EA%B5%AC%EB%8B%A8-NANOMAT/27.Center%20for%20Nanoparticle%20Research%20%28standalone%29.html"
+    },
+    {
+      "no": 28,
+      "id": "ex-02",
+      "group": "외부",
+      "name_ko": "RNA연구단",
+      "abbr": "RNA",
+      "slug": "rna",
+      "url": "https://collab.wylieax.com/user/kdg0534/units/28_ex-02-RNA%EC%97%B0%EA%B5%AC%EB%8B%A8-RNA/RNA%20Main%20%28standalone%29.html"
+    },
+    {
+      "no": 29,
+      "id": "ex-03",
+      "group": "외부",
+      "name_ko": "뇌과학이미징연구단",
+      "abbr": "CNIR",
+      "slug": "cnir",
+      "url": "https://collab.wylieax.com/user/kdg0534/units/29_ex-03-%EB%87%8C%EA%B3%BC%ED%95%99%EC%9D%B4%EB%AF%B8%EC%A7%95%EC%97%B0%EA%B5%AC%EB%8B%A8-CNIR/CNIR%20Main%20%28standalone%29.html"
+    },
+    {
+      "no": 30,
+      "id": "ex-04",
+      "group": "외부",
+      "name_ko": "분자분광학및동력학연구단",
+      "abbr": "CMSD",
+      "slug": "cmsd",
+      "url": "https://collab.wylieax.com/user/kdg0534/units/30_ex-04-%EB%B6%84%EC%9E%90%EB%B6%84%EA%B4%91%ED%95%99%EB%B0%8F%EB%8F%99%EB%A0%A5%ED%95%99%EC%97%B0%EA%B5%AC%EB%8B%A8-CMSD/CMSD%20Main%20%28standalone%29.html"
+    },
+    {
+      "no": 31,
+      "id": "ex-05",
+      "group": "외부",
+      "name_ko": "이차원양자헤테로구조체연구단",
+      "abbr": "2DQH",
+      "slug": "2dqh",
+      "url": "https://collab.wylieax.com/user/kdg0534/units/31_ex-05-%EC%9D%B4%EC%B0%A8%EC%9B%90%EC%96%91%EC%9E%90%ED%97%A4%ED%85%8C%EB%A1%9C%EA%B5%AC%EC%A1%B0%EC%B2%B4%EC%97%B0%EA%B5%AC%EB%8B%A8-2DQH/2DQH%20Main%20%28standalone%29.html"
+    },
+    {
+      "no": 32,
+      "id": "ad-01",
+      "group": "행정",
+      "name_ko": "리서치솔루션센터",
+      "abbr": "RSC",
+      "slug": "rsc",
+      "url": "https://collab.wylieax.com/user/kdg0534/units/32_ad-01-%EB%A6%AC%EC%84%9C%EC%B9%98%EC%86%94%EB%A3%A8%EC%85%98%EC%84%BC%ED%84%B0-RSC/RSC%20Main%20%28standalone%29.html"
+    },
+    {
+      "no": 33,
+      "id": "ad-02",
+      "group": "행정",
+      "name_ko": "리빙인코리아",
+      "abbr": "LIK",
+      "slug": "lik",
+      "url": "https://collab.wylieax.com/user/kdg0534/units/33_ad-02-%EB%A6%AC%EB%B9%99%EC%9D%B8%EC%BD%94%EB%A6%AC%EC%95%84-LIK/LIK%20Main%20%28standalone%29.html"
+    }
+  ]
+}
